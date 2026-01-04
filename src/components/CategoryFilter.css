@@ -1,0 +1,76 @@
+.category-filter {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.category-filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.category-filter-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: var(--text-secondary, #94a3b8);
+}
+
+.category-filter-actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.category-action-btn {
+  padding: 0.25rem 0.5rem;
+  font-size: 0.75rem;
+  background: transparent;
+  border: 1px solid var(--border-color, #3a3a5e);
+  border-radius: 4px;
+  color: var(--text-secondary, #94a3b8);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-action-btn:hover:not(:disabled) {
+  background: var(--hover-bg, #2a2a4e);
+  color: var(--text-primary, #f8fafc);
+}
+
+.category-action-btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.category-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.category-btn {
+  padding: 0.5rem 1rem;
+  font-size: 0.875rem;
+  background: var(--btn-bg, #1a1a2e);
+  border: 1px solid var(--border-color, #3a3a5e);
+  border-radius: 6px;
+  color: var(--text-primary, #f8fafc);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-btn:hover {
+  background: var(--hover-bg, #2a2a4e);
+  border-color: var(--focus-color, #6366f1);
+}
+
+.category-btn.active {
+  background: var(--active-bg, #6366f1);
+  border-color: var(--active-bg, #6366f1);
+  color: white;
+}
+
+.category-btn:focus {
+  outline: 2px solid var(--focus-color, #6366f1);
+  outline-offset: 2px;
+}

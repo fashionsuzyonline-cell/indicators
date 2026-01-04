@@ -1,0 +1,77 @@
+.perf-monitor {
+  position: fixed;
+  bottom: 16px;
+  right: 16px;
+  z-index: 9999;
+  font-family: 'Monaco', 'Menlo', monospace;
+  font-size: 12px;
+}
+
+.perf-toggle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 12px;
+  background: rgba(26, 26, 46, 0.95);
+  border: 1px solid #3a3a5e;
+  border-radius: 8px;
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+}
+
+.fps-badge {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
+
+.perf-details {
+  position: absolute;
+  bottom: 100%;
+  right: 0;
+  margin-bottom: 8px;
+  padding: 16px;
+  background: rgba(26, 26, 46, 0.95);
+  border: 1px solid #3a3a5e;
+  border-radius: 8px;
+  min-width: 200px;
+  backdrop-filter: blur(8px);
+}
+
+.perf-details h4 {
+  margin: 0 0 12px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #f8fafc;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.perf-no-data {
+  margin: 0;
+  color: #64748b;
+  font-style: italic;
+}
+
+.perf-metrics {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.perf-metric {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.metric-name {
+  color: #94a3b8;
+}
+
+.metric-value {
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+}
